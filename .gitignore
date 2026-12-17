@@ -1,0 +1,62 @@
+# DUT và tài liệu do học phần cung cấp
+apb_uart.v
+*.svp
+SPEC-APB-UART.pdf
+/Lec/
+
+# Chỉ đưa báo cáo chi tiết lên GitHub, bỏ qua mẫu và bản nháp
+/output/*
+!/output/Bao_cao_BTL_ET4356_APB_UART_chi_tiet.docx
+/.output/
+~$*
+*.zip
+*.7z
+*.tar.gz
+
+# Kết quả hồi quy, thư viện và tệp tạm của Questa
+/logs/
+/coverage/
+/work/
+/build/
+/sim_build/
+modelsim.ini
+transcript
+vsim_stacktrace.vstf
+*.log
+*.vcd
+*.wlf
+*.ucdb
+*.qdb
+*.qpg
+*.qtl
+*.vstf
+
+# Thiết lập máy, thông tin bản quyền và khóa riêng
+.env
+.env.*
+!.env.example
+questa-env.sh
+*.lic
+license.dat
+*.pem
+*.key
+
+# Quy ước trợ lý và cấu hình trình soạn thảo trên máy
+/AGENTS.md
+/.agents/
+/.codex/
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Môi trường và bộ nhớ đệm Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
